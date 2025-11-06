@@ -1,0 +1,5 @@
+com\example\codereview\model\ReviewResponse.class
+com\example\codereview\openai\OpenAIReviewClient.class
+com\example\codereview\CodeReviewApplication.class
+com\example\codereview\model\ReviewRequest.class
+com\example\codereview\controller\CodeReviewController.class
